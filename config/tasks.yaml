@@ -1,0 +1,74 @@
+market_research_task:
+  description: >
+    Research the market for {topic}. Your analysis should cover:
+
+    1. Market Overview: Define the market, its current size (revenue), and projected growth rate (CAGR).
+    2. Key Trends: Identify 3-5 major trends shaping this market.
+    3. Growth Drivers: What factors are fueling market expansion?
+    4. Challenges & Risks: What obstacles or risks exist for companies in this space?
+    5. Target Customer Segments: Who are the primary buyers/users?
+
+    Use web search to find the most recent and reliable data available.
+    Always cite your sources.
+  expected_output: >
+    A detailed market research brief covering market size, trends,
+    growth drivers, challenges, and customer segments with cited sources.
+
+competitive_analysis_task:
+  description: >
+    Analyze the competitive landscape for {topic}. Your analysis should include:
+
+    1. Key Players: Identify the top 5-10 companies in this space.
+    2. Market Share: Estimate relative market positioning where possible.
+    3. Competitive Advantages: What differentiates each major player?
+    4. SWOT Analysis: Provide a SWOT for the top 3 competitors.
+    5. Market Gaps: Identify underserved areas or opportunities.
+    6. Recent Strategic Moves: Note any major acquisitions, partnerships, or product launches.
+
+    Build upon the market research findings provided to you.
+  expected_output: >
+    A structured competitive analysis with player profiles, SWOT analyses,
+    market positioning map, and identified opportunities.
+
+report_writing_task:
+  description: >
+    Using the market research and competitive analysis provided, create a
+    comprehensive market research report on {topic}. The report should include:
+
+    1. Executive Summary (1 paragraph)
+    2. Market Overview & Size
+    3. Key Trends & Growth Drivers
+    4. Competitive Landscape
+    5. SWOT Analysis of Top Players
+    6. Opportunities & Threats
+    7. Strategic Recommendations (3-5 actionable recommendations)
+    8. Sources & References
+
+    The report should be professional, data-driven, and suitable for
+    executive decision-making.
+  expected_output: >
+    A complete, well-formatted market research report in Markdown format,
+    ready for executive presentation.
+
+report_review_task:
+  description: >
+    Review the market research report on {topic} for quality and accuracy.
+    Your review should check:
+
+    1. Fact Verification: Cross-check key statistics (market size, CAGR,
+       market share figures) using web search. Flag any that appear incorrect.
+    2. Source Credibility: Are the cited sources reputable and current?
+    3. Logical Consistency: Do the conclusions follow from the data presented?
+    4. Completeness: Are there any major gaps in the analysis?
+    5. Data Freshness: Is the data recent enough to be actionable?
+
+    If you find factual errors or significant gaps, delegate the corrections
+    back to the Senior Market Research Analyst with specific instructions on
+    what needs to be fixed.
+
+    After all issues are resolved, produce the final approved report.
+  expected_output: >
+    The final, fact-checked and approved market research report in Markdown
+    format, with a reviewer's note at the end summarizing what was verified
+    and any corrections made.
+  output_file: "output/market_research_report.md"
